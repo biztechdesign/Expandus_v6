@@ -1,0 +1,1206 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expandus — Build a Business That Scales Beyond You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=35">
+</head>
+<body>
+
+<!-- â•â•â•â• NAV â•â•â•â• -->
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="/" class="nav__logo">
+      <img src="img/expandus-logo.svg" alt="Expandus Business Coaching">
+    </a>
+
+    <ul class="nav__menu">
+      <li class="nav__item">
+        <button class="nav__lnk" aria-expanded="false" aria-haspopup="true">About Us
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <div class="nav__drop">
+          <a href="#">Our Story</a>
+          <a href="#">Our Team</a>
+          <a href="#">ActionCOACH Partnership</a>
+          <a href="#">The Red Dot Theory™</a>
+        </div>
+      </li>
+
+      <li class="nav__item">
+        <button class="nav__lnk" aria-expanded="false" aria-haspopup="true">Industry
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <div class="nav__drop">
+          <a href="#">IT &amp; Software</a>
+          <a href="#">Manufacturing &amp; Engineering</a>
+        </div>
+      </li>
+
+      <li class="nav__item">
+        <button class="nav__lnk" aria-expanded="false" aria-haspopup="true">Programs
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <div class="nav__drop">
+          <a href="#">Scale Coaching</a>
+          <a href="#">Group Coaching</a>
+          <a href="#">Workshops</a>
+          <a href="#">Business Maturity Diagnostic™</a>
+        </div>
+      </li>
+
+      <li class="nav__item">
+        <button class="nav__lnk" aria-expanded="false" aria-haspopup="true">Our Approach
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <div class="nav__drop">
+          <a href="#">Diagnose</a>
+          <a href="#">Design</a>
+          <a href="#">Develop</a>
+          <a href="#">Deploy</a>
+        </div>
+      </li>
+
+      <li class="nav__item"><a href="#" class="nav__lnk">Diagnostic</a></li>
+      <li class="nav__item"><a href="#events" class="nav__lnk">Events</a></li>
+      <li class="nav__item"><a href="#success" class="nav__lnk">Success Stories</a></li>
+
+      <li class="nav__item">
+        <button class="nav__lnk" aria-expanded="false" aria-haspopup="true">Resources
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </button>
+        <div class="nav__drop">
+          <a href="#">Blog</a>
+          <a href="#">Ebooks &amp; Guides</a>
+          <a href="#">Assessments</a>
+          <a href="#">Videos</a>
+        </div>
+      </li>
+
+    </ul>
+
+    <div class="nav__ctas">
+      <button class="btn btn--coral-cta">Get in Touch <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+    </div>
+
+    <button class="nav__burger" onclick="var mn=document.getElementById('mobileNav');mn.classList.toggle('open');this.setAttribute('aria-expanded',mn.classList.contains('open'))" aria-expanded="false" aria-label="Open menu" aria-controls="mobileNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="nav__mobile" id="mobileNav">
+  <a href="#">About Us</a>
+  <a href="#">Industry</a>
+  <a href="#">Programs</a>
+  <a href="#">Our Approach</a>
+  <a href="#">Diagnostic</a>
+  <a href="#events">Events</a>
+  <a href="#success">Success Stories</a>
+  <a href="#">Resources</a>
+  <div class="m-ctas">
+    <a href="#" class="btn btn--coral-cta">Get in Touch <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+  </div>
+</div>
+
+
+<!-- â•â•â•â• HERO â•â•â•â• -->
+<section class="hero" id="main">
+  <div class="hero__visual">
+    <img class="hero__img" src="img/hero.svg" alt="Business growth network illustration">
+  </div>
+
+  <div class="hero__grid">
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="hero__eyebrow-text">Move The Red Dot™</span>
+      </div>
+      <h1 class="hero__h1">Build a business that<br><span>scales beyond you.</span></h1>
+    </div>
+
+    <div class="hero__info">
+      <p class="hero__desc text-lg text-muted">Expandus helps founders cross the Founder Dependency Chasm™ and transform founder-led businesses into scalable, system-driven, self-sustaining organisations — moving you from operational dependence to scalable leadership.</p>
+      <div class="hero__cta-wrap">
+        <div class="hero__actions">
+          <a href="#" class="btn btn--outline-w-cta">Identify Your Red Dot Stage™ <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <a href="#" class="btn btn--outline-cta">Book A Scale Session <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Journey Chart (hidden) -->
+    <div class="jchart hidden">
+      <div class="jchart__top">
+        <span class="pill pill--purple">The Red Dot Journey™</span>
+      </div>
+      <div class="jchart__divlabels">
+        <span>Not Investible Business</span>
+        <span class="jchart__divlabel-chasm">Investible Business</span>
+      </div>
+      <div class="jchart__bars">
+
+        <!-- Bar 01 -->
+        <div class="jchart__col">
+          <div class="jchart__bar jchart__bar--s1" style="height:28%">
+            <div class="jchart__dot-r"></div>
+          </div>
+          <span class="jchart__lbl">01</span>
+        </div>
+
+        <!-- Bar 02 -->
+        <div class="jchart__col">
+          <div class="jchart__bar jchart__bar--s2" style="height:40%">
+            <div class="jchart__dot-r"></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div></div>
+          </div>
+          <span class="jchart__lbl">02</span>
+        </div>
+
+        <!-- Bar 03 -->
+        <div class="jchart__col">
+          <div class="jchart__bar jchart__bar--s3" style="height:56%">
+            <div class="jchart__dot-r"></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div></div>
+          </div>
+          <span class="jchart__lbl">03</span>
+        </div>
+
+        <!-- CHASM -->
+        <div class="jchart__col" style="position:relative">
+          <div class="jchart__bar jchart__bar--chasm" style="height:94%;width:100%;position:relative">
+            <div class="jchart__dot-r" style="box-shadow:0 0 0 3px rgba(240,79,83,.3)"></div>
+            <div style="display:flex;gap:2px;flex-wrap:wrap;justify-content:center;max-width:32px">
+              <div class="jchart__dot-p"></div><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div>
+              <div class="jchart__dot-p"></div><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div>
+              <div class="jchart__dot-r" style="width:6px;height:6px"></div><div class="jchart__dot-p"></div>
+            </div>
+          </div>
+          <span class="jchart__lbl jchart__lbl--chasm">Chasm</span>
+        </div>
+
+        <!-- Bar 04 -->
+        <div class="jchart__col">
+          <div class="jchart__bar jchart__bar--s4" style="height:54%">
+            <div class="jchart__dot-r" style="width:7px;height:7px"></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-p"></div><div class="jchart__dot-p"></div></div>
+          </div>
+          <span class="jchart__lbl">04</span>
+        </div>
+
+        <!-- Bar 05 -->
+        <div class="jchart__col">
+          <div class="jchart__bar jchart__bar--s5" style="height:72%">
+            <div class="jchart__dot-r" style="width:6px;height:6px;opacity:.7"></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-g" style="background:rgba(255,255,255,.6)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.6)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.6)"></div></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-g" style="background:rgba(255,255,255,.4)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.4)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.4)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.4)"></div></div>
+          </div>
+          <span class="jchart__lbl">05</span>
+        </div>
+
+        <!-- Bar 06 -->
+        <div class="jchart__col">
+          <div class="jchart__bar jchart__bar--s6" style="height:88%">
+            <div class="jchart__dot-r" style="width:5px;height:5px;opacity:.5;margin-left:18px"></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-g" style="background:rgba(255,255,255,.7)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.7)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.7)"></div></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-g" style="background:rgba(255,255,255,.5)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.5)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.5)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.5)"></div></div>
+            <div style="display:flex;gap:3px"><div class="jchart__dot-g" style="background:rgba(255,255,255,.35)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.35)"></div><div class="jchart__dot-g" style="background:rgba(255,255,255,.35)"></div></div>
+          </div>
+          <span class="jchart__lbl">06</span>
+        </div>
+      </div>
+      <p class="jchart__caption">The founder moves from the centre of everything to the edge — free to lead, free to grow.</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- LOGOS STRIP -->
+<div class="logos">
+  <div class="logos__inner">
+    <h5 class="logos__heading">Trusted by 100+<br>businesses across<br>India</h5>
+    <div class="logos__track-wrap">
+      <div class="logos__track">
+        <img class="logos__img" src="img/Rectangle 26.png" alt="Kuro Bots">
+        <img class="logos__img" src="img/Rectangle 266.png" alt="Cleanergy">
+        <img class="logos__img" src="img/Rectangle 265.png" alt="Systango">
+        <img class="logos__img" src="img/Rectangle 264.png" alt="SSD Technology Partners">
+        <img class="logos__img" src="img/Rectangle 263.png" alt="TekMindz">
+        <img class="logos__img" src="img/Rectangle 261.png" alt="Promact">
+        <img class="logos__img" src="img/Rectangle 26.png" alt="" aria-hidden="true">
+        <img class="logos__img" src="img/Rectangle 266.png" alt="" aria-hidden="true">
+        <img class="logos__img" src="img/Rectangle 265.png" alt="" aria-hidden="true">
+        <img class="logos__img" src="img/Rectangle 264.png" alt="" aria-hidden="true">
+        <img class="logos__img" src="img/Rectangle 263.png" alt="" aria-hidden="true">
+        <img class="logos__img" src="img/Rectangle 261.png" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- â•â•â•â• RED DOT THEORY â•â•â•â• -->
+<section class="sec rdt" id="rdt">
+
+  <!-- Desktop / tablet — pinned scroll-driven storytelling: one stage visible at a time -->
+  <div class="rdt-story" data-rdt-story>
+    <div class="rdt-story__pin">
+      <div class="wrap rdt-story__inner">
+        <div class="sec__hd rdt-story__hd">
+          <div class="rdt-story__hd-text">
+            <span class="eyebrow">The Red Dot Theory™</span>
+            <h2>The 6-Stage Journey from<br>Founder-Dependent to Enterprise-Driven</h2>
+          </div>
+          <a href="#" class="btn btn--cta rdt-story__hd-cta">Identify My Red Dot Stage™ <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+        <div class="rdt-story__grid">
+
+        <!-- Left — stage image -->
+        <div class="rdt-story__media" aria-hidden="true">
+          <div class="rdt-story__media-frame">
+            <img class="rdt-story__img is-active" data-stage-img="0" src="img/step_1.svg" alt="">
+            <img class="rdt-story__img"           data-stage-img="1" src="img/step_2.svg" alt="">
+            <img class="rdt-story__img"           data-stage-img="2" src="img/step_3.svg" alt="">
+            <img class="rdt-story__img"           data-stage-img="3" src="img/step_4.svg" alt="">
+            <img class="rdt-story__img"           data-stage-img="4" src="img/step_5.svg" alt="">
+            <img class="rdt-story__img"           data-stage-img="5" src="img/step_6.svg" alt="">
+          </div>
+        </div>
+
+        <!-- Center — vertical timeline -->
+        <nav class="rdt-story__timeline" aria-label="The Red Dot Theory stages">
+          <div class="rdt-story__tl-track">
+            <ul class="rdt-story__tl-list">
+              <li class="rdt-story__tl-item is-active" data-stage-nav="0">
+                <span class="rdt-story__tl-dot"></span>
+                <span class="rdt-story__tl-label">Survival Mode</span>
+              </li>
+              <li class="rdt-story__tl-item" data-stage-nav="1">
+                <span class="rdt-story__tl-dot"></span>
+                <span class="rdt-story__tl-label">Controlled Chaos</span>
+              </li>
+              <li class="rdt-story__tl-item" data-stage-nav="2">
+                <span class="rdt-story__tl-dot"></span>
+                <span class="rdt-story__tl-label">Founder Bottleneck</span>
+              </li>
+              <li class="rdt-story__tl-item rdt-story__tl-item--chasm" data-stage-nav="3">
+                <span class="rdt-story__tl-dot"></span>
+                <span class="rdt-story__tl-label">Founder Dependency Chasm™</span>
+              </li>
+              <li class="rdt-story__tl-chasm-divider" aria-hidden="true">
+                <span class="rdt-story__tl-chasm-text">Chasm</span>
+              </li>
+              <li class="rdt-story__tl-item" data-stage-nav="4">
+                <span class="rdt-story__tl-dot"></span>
+                <span class="rdt-story__tl-label">Strategic Leadership</span>
+              </li>
+              <li class="rdt-story__tl-item" data-stage-nav="5">
+                <span class="rdt-story__tl-dot"></span>
+                <span class="rdt-story__tl-label">Legacy &amp; Enterprise Scale</span>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Right — all six stages, laid out as one tall editorial column that scrolls internally -->
+        <div class="rdt-story__content">
+          <div class="rdt-story__scroll" data-rdt-scroll>
+            <div class="rdt-story__panel" data-stage-panel="0">
+              <h5 class="rdt-story__heading">Survival Mode</h5>
+              <div class="rdt-story__sep" aria-hidden="true"></div>
+              <p class="rdt-story__desc">Every successful business begins with the founder doing everything. Sales, delivery, hiring, finance and operations all depend on one person.</p>
+              <a href="stage-1.html" class="rdt-story__link link-arrow">Read More</a>
+            </div>
+            <div class="rdt-story__panel" data-stage-panel="1">
+              <h5 class="rdt-story__heading">Controlled Chaos</h5>
+              <div class="rdt-story__sep" aria-hidden="true"></div>
+              <p class="rdt-story__desc">A small team now exists, but everyone still depends on the founder. Decisions large and small keep flowing through one person as the business races to keep pace with growth.</p>
+              <a href="red-dot-theory.html#stage-2" class="rdt-story__link link-arrow">Read More</a>
+            </div>
+            <div class="rdt-story__panel" data-stage-panel="2">
+              <h5 class="rdt-story__heading">Founder Bottleneck</h5>
+              <div class="rdt-story__sep" aria-hidden="true"></div>
+              <p class="rdt-story__desc">As the company grows, the founder becomes the bottleneck. Approvals queue up, work accumulates, and the organisation struggles to scale beyond what one person can process.</p>
+              <a href="red-dot-theory.html#stage-3" class="rdt-story__link link-arrow">Read More</a>
+            </div>
+            <div class="rdt-story__panel" data-stage-panel="3">
+              <h5 class="rdt-story__heading">Founder Dependency Chasm™</h5>
+              <div class="rdt-story__sep" aria-hidden="true"></div>
+              <p class="rdt-story__desc">The organisation looks mature on the surface, but every critical decision still flows through the founder. This is the most dangerous — and most common — stage: revenue may keep growing while organisational maturity does not.</p>
+              <a href="red-dot-theory.html#stage-4" class="rdt-story__link link-arrow">Read More</a>
+            </div>
+            <div class="rdt-story__panel" data-stage-panel="4">
+              <h5 class="rdt-story__heading">Strategic Leadership</h5>
+              <div class="rdt-story__sep" aria-hidden="true"></div>
+              <p class="rdt-story__desc">The founder steps back from daily decisions as a capable leadership team runs the business — freeing them to focus on strategy, growth, key relationships and new opportunities.</p>
+              <a href="red-dot-theory.html#stage-5" class="rdt-story__link link-arrow">Read More</a>
+            </div>
+            <div class="rdt-story__panel" data-stage-panel="5">
+              <h5 class="rdt-story__heading">Legacy &amp; Enterprise Scale</h5>
+              <div class="rdt-story__sep" aria-hidden="true"></div>
+              <p class="rdt-story__desc">The organisation now operates without the founder. As owner, chairperson, board member or vision keeper, the founder has built something institution-led rather than founder-led.</p>
+              <a href="red-dot-theory.html#stage-6" class="rdt-story__link link-arrow">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile — vertical stacked cards -->
+  <div class="rdt-story__mobile">
+    <div class="wrap rdt-story__mobile-track">
+
+      <article class="rdt-story__mcard">
+        <div class="rdt-story__mcard-img"><img src="img/step_1.svg" alt="" aria-hidden="true"></div>
+        <div class="rdt-story__mcard-tag"><span class="rdt-story__mcard-dot"></span>Stage 1 — Survival Mode</div>
+        <h5 class="rdt-story__heading">Survival Mode</h5>
+        <p class="rdt-story__desc">Every successful business begins with the founder doing everything. Sales, delivery, hiring, finance and operations all depend on one person.</p>
+        <a href="stage-1.html" class="rdt-story__link link-arrow">Read More</a>
+      </article>
+
+      <article class="rdt-story__mcard">
+        <div class="rdt-story__mcard-img"><img src="img/step_2.svg" alt="" aria-hidden="true"></div>
+        <div class="rdt-story__mcard-tag"><span class="rdt-story__mcard-dot"></span>Stage 2 — Controlled Chaos</div>
+        <h5 class="rdt-story__heading">Controlled Chaos</h5>
+        <p class="rdt-story__desc">A small team now exists, but everyone still depends on the founder. Decisions large and small keep flowing through one person as the business races to keep pace with growth.</p>
+        <a href="red-dot-theory.html#stage-2" class="rdt-story__link link-arrow">Read More</a>
+      </article>
+
+      <article class="rdt-story__mcard">
+        <div class="rdt-story__mcard-img"><img src="img/step_3.svg" alt="" aria-hidden="true"></div>
+        <div class="rdt-story__mcard-tag"><span class="rdt-story__mcard-dot"></span>Stage 3 — Founder Bottleneck</div>
+        <h5 class="rdt-story__heading">Founder Bottleneck</h5>
+        <p class="rdt-story__desc">As the company grows, the founder becomes the bottleneck. Approvals queue up, work accumulates, and the organisation struggles to scale beyond what one person can process.</p>
+        <a href="red-dot-theory.html#stage-3" class="rdt-story__link link-arrow">Read More</a>
+      </article>
+
+      <article class="rdt-story__mcard rdt-story__mcard--chasm">
+        <div class="rdt-story__mcard-img"><img src="img/step_4.svg" alt="" aria-hidden="true"></div>
+        <div class="rdt-story__mcard-tag"><span class="rdt-story__mcard-dot"></span>Stage 4 — Founder Dependency Chasm™</div>
+        <h5 class="rdt-story__heading">Founder Dependency Chasm™</h5>
+        <p class="rdt-story__desc">The organisation looks mature on the surface, but every critical decision still flows through the founder. This is the most dangerous — and most common — stage: revenue may keep growing while organisational maturity does not.</p>
+        <a href="red-dot-theory.html#stage-4" class="rdt-story__link link-arrow">Read More</a>
+      </article>
+
+      <article class="rdt-story__mcard">
+        <div class="rdt-story__mcard-img"><img src="img/step_5.svg" alt="" aria-hidden="true"></div>
+        <div class="rdt-story__mcard-tag"><span class="rdt-story__mcard-dot"></span>Stage 5 — Strategic Leadership</div>
+        <h5 class="rdt-story__heading">Strategic Leadership</h5>
+        <p class="rdt-story__desc">The founder steps back from daily decisions as a capable leadership team runs the business — freeing them to focus on strategy, growth, key relationships and new opportunities.</p>
+        <a href="red-dot-theory.html#stage-5" class="rdt-story__link link-arrow">Read More</a>
+      </article>
+
+      <article class="rdt-story__mcard">
+        <div class="rdt-story__mcard-img"><img src="img/step_6.svg" alt="" aria-hidden="true"></div>
+        <div class="rdt-story__mcard-tag"><span class="rdt-story__mcard-dot"></span>Stage 6 — Legacy &amp; Enterprise Scale</div>
+        <h5 class="rdt-story__heading">Legacy &amp; Enterprise Scale</h5>
+        <p class="rdt-story__desc">The organisation now operates without the founder. As owner, chairperson, board member or vision keeper, the founder has built something institution-led rather than founder-led.</p>
+        <a href="red-dot-theory.html#stage-6" class="rdt-story__link link-arrow">Read More</a>
+      </article>
+
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="sec__cta">
+      <a href="#" class="btn btn--cta">Identify My Red Dot Stage™ <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- â•â•â•â• WHAT WE DO â•â•â•â• -->
+<section class="sec sec--gray wwd">
+  <div class="wrap">
+
+    <!-- Row 1: image left, content right -->
+    <div class="wwd__layout">
+
+      <!-- Left: premium 2x2 counter panel -->
+      <div class="wwd__left">
+        <div class="wwd__stats-panel">
+          <div class="wwd__stat-cell">
+            <strong class="wwd__stat-num">1000+</strong>
+            <span class="wwd__stat-label">Businesses Coached</span>
+          </div>
+          <div class="wwd__stat-cell">
+            <strong class="wwd__stat-num">12</strong>
+            <span class="wwd__stat-label">Years Experience</span>
+          </div>
+          <div class="wwd__stat-cell">
+            <strong class="wwd__stat-num">2</strong>
+            <span class="wwd__stat-label">Industries Served</span>
+          </div>
+          <div class="wwd__stat-cell">
+            <strong class="wwd__stat-num">6-Stage</strong>
+            <span class="wwd__stat-label">Growth Framework</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: eyebrow, title, desc, checklist, CTA -->
+      <div class="wwd__content">
+        <span class="eyebrow">What We Do</span>
+        <h2>Helping Founders Scale with Confidence</h2>
+        <p class="sec__desc text-lg text-muted">At Expandus, we work alongside business owners as trusted advisors, coaches, and strategic partners — helping you make better decisions, build stronger leadership, and execute consistently.</p>
+
+        <div class="wwd__checklist">
+
+          <div class="wwd__chk-item">
+            <span class="wwd__chk-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <p class="wwd__chk-label">Proven Business Experience</p>
+          </div>
+
+          <div class="wwd__chk-item">
+            <span class="wwd__chk-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <p class="wwd__chk-label">Industry-Specific Expertise</p>
+          </div>
+
+          <div class="wwd__chk-item">
+            <span class="wwd__chk-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <p class="wwd__chk-label">A Clear Growth Roadmap</p>
+          </div>
+
+          <div class="wwd__chk-item">
+            <span class="wwd__chk-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </span>
+            <p class="wwd__chk-label">Coaching That Fits Your Stage</p>
+          </div>
+
+        </div>
+
+        <div class="sec__cta">
+          <a href="#" class="btn btn--outline-cta">Read More <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- â•â•â•â• OUR APPROACH â•â•â•â• -->
+<section class="approach sec">
+  <div class="wrap">
+    <div class="approach__hdr">
+      <div class="sec__hd">
+        <span class="eyebrow">Our Approach</span>
+        <h2>A Structured Path To Scalable Growth</h2>
+      </div>
+      <div class="sec__cta">
+        <a href="#" class="btn btn--outline-cta">Learn About Our Approach <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+
+    <div class="approach__steps">
+
+      <div class="approach__step">
+        <span class="approach__step-label">Step-01</span>
+        <span class="approach__step-dot" aria-hidden="true"></span>
+        <h5 class="approach__step-title">Diagnose</h5>
+        <p class="approach__step-desc">Understand your current business maturity and founder dependency levels.</p>
+      </div>
+
+      <div class="approach__step">
+        <span class="approach__step-label">Step-02</span>
+        <span class="approach__step-dot" aria-hidden="true"></span>
+        <h5 class="approach__step-title">Design</h5>
+        <p class="approach__step-desc">Identify the leadership, systems, and strategic priorities required for your next stage of growth.</p>
+      </div>
+
+      <div class="approach__step">
+        <span class="approach__step-label">Step-03</span>
+        <span class="approach__step-dot" aria-hidden="true"></span>
+        <h5 class="approach__step-title">Develop</h5>
+        <p class="approach__step-desc">Build the capabilities, accountability, and operational structure needed to scale sustainably.</p>
+      </div>
+
+      <div class="approach__step">
+        <span class="approach__step-label">Step-04</span>
+        <span class="approach__step-dot" aria-hidden="true"></span>
+        <h5 class="approach__step-title">Deploy</h5>
+        <p class="approach__step-desc">Execute consistently through coaching, mentoring, implementation support, and measurable outcomes.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- â•â•â•â• INDUSTRIES â•â•â•â• -->
+<section class="ind sec">
+  <div class="ind__layout">
+
+    <div class="ind__intro">
+      <span class="eyebrow">Industry Expertise</span>
+      <h2>Industry-Specific Business Coaching</h2>
+      <p class="sec__desc text-lg text-muted">Expandus delivers specialised coaching frameworks built for the realities of your industry — because scaling a software company and scaling a manufacturing business demand different playbooks.</p>
+      <div class="sec__cta">
+        <a href="#" class="btn btn--cta">Explore All Industries <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+
+    <div class="ind__rows">
+
+      <div class="ind__industry">
+        <div class="ind__cell ind__cell--img">
+          <img src="img/IT.png" alt="IT &amp; Software Companies">
+        </div>
+        <div class="ind__cell ind__cell--content ind__cell--primary">
+          <h3 class="ind__name">IT &amp; Software Companies</h3>
+          <p class="ind__desc">Helping software services, SaaS, product engineering, and technology companies scale beyond founder dependency.</p>
+          <a href="#" class="ind__link link-arrow">Learn More</a>
+        </div>
+      </div>
+
+      <div class="ind__industry ind__industry--reverse">
+        <div class="ind__cell ind__cell--content ind__cell--accent">
+          <h3 class="ind__name">Manufacturing &amp; Engineering</h3>
+          <p class="ind__desc">Helping manufacturing, automotive, EPC, and engineering businesses strengthen systems, leadership, and execution.</p>
+          <a href="#" class="ind__link link-arrow">Learn More</a>
+        </div>
+        <div class="ind__cell ind__cell--img">
+          <img src="img/manufacturing.png" alt="Manufacturing &amp; Engineering">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- â•â•â•â• EVENTS â•â•â•â• -->
+<section class="sec events" id="events">
+  <div class="wrap">
+    <div class="events__hdr">
+      <div class="sec__hd">
+        <span class="eyebrow">Live &amp; Virtual</span>
+        <h2>Upcoming Events &amp; Webinars</h2>
+      </div>
+    </div>
+    <div class="events__list">
+
+      <article class="ecard">
+        <div class="ecard__img">
+          <img src="img/IMG_1443.jpg" alt="Event">
+        </div>
+        <div class="ecard__body">
+          <div class="ecard__top">
+            <span class="ecard__date">24 Jun</span>
+            <span class="ecard__divider"></span>
+            <span class="ecard__duration">90 min</span>
+          </div>
+          <h3 class="ecard__title">Crossing the Founder Dependency Chasm™</h3>
+          <p class="ecard__category"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 2h5.5L14 8.5 8.5 14 2 7.5V2Z" stroke-linejoin="round"/><circle cx="5" cy="5" r="1" fill="currentColor" stroke="none"/></svg>All Founders</p>
+          <p class="ecard__org"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="6" r="3"/><path d="M2 14c0-3.314 2.686-6 6-6s6 2.686 6 6"/></svg>Expandus Coaching Team</p>
+          <a href="#" class="ecard__reg link-arrow">Read More</a>
+        </div>
+      </article>
+
+      <article class="ecard">
+        <div class="ecard__img">
+          <img src="img/IMG_1871.jpg" alt="Event">
+        </div>
+        <div class="ecard__body">
+          <div class="ecard__top">
+            <span class="ecard__date">02 Jul</span>
+            <span class="ecard__divider"></span>
+            <span class="ecard__duration">60 min</span>
+          </div>
+          <h3 class="ecard__title">Building Scalable Systems in IT &amp; SaaS</h3>
+          <p class="ecard__category"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 2h5.5L14 8.5 8.5 14 2 7.5V2Z" stroke-linejoin="round"/><circle cx="5" cy="5" r="1" fill="currentColor" stroke="none"/></svg>IT &amp; Software</p>
+          <p class="ecard__org"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="6" r="3"/><path d="M2 14c0-3.314 2.686-6 6-6s6 2.686 6 6"/></svg>Expandus IT Practice</p>
+          <a href="#" class="ecard__reg link-arrow">Read More</a>
+        </div>
+      </article>
+
+      <article class="ecard">
+        <div class="ecard__img">
+          <img src="img/IMG_9157-e1720432462923.jpg" alt="Event">
+        </div>
+        <div class="ecard__body">
+          <div class="ecard__top">
+            <span class="ecard__date">15 Jul</span>
+            <span class="ecard__divider"></span>
+            <span class="ecard__duration">Half day</span>
+          </div>
+          <h3 class="ecard__title">From Doer to Leader: For Manufacturing Founders</h3>
+          <p class="ecard__category"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 2h5.5L14 8.5 8.5 14 2 7.5V2Z" stroke-linejoin="round"/><circle cx="5" cy="5" r="1" fill="currentColor" stroke="none"/></svg>Manufacturing</p>
+          <p class="ecard__org"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="6" r="3"/><path d="M2 14c0-3.314 2.686-6 6-6s6 2.686 6 6"/></svg>Expandus Manufacturing Practice</p>
+          <a href="#" class="ecard__reg link-arrow">Read More</a>
+        </div>
+      </article>
+
+      <article class="ecard">
+        <div class="ecard__img">
+          <img src="img/IMG_1443.jpg" alt="Event">
+        </div>
+        <div class="ecard__body">
+          <div class="ecard__top">
+            <span class="ecard__date">28 Jul</span>
+            <span class="ecard__divider"></span>
+            <span class="ecard__duration">2 hrs</span>
+          </div>
+          <h3 class="ecard__title">Scale Beyond You: Leadership for Growth-Stage Founders</h3>
+          <p class="ecard__category"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 2h5.5L14 8.5 8.5 14 2 7.5V2Z" stroke-linejoin="round"/><circle cx="5" cy="5" r="1" fill="currentColor" stroke="none"/></svg>All Founders</p>
+          <p class="ecard__org"><svg class="ecard__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="6" r="3"/><path d="M2 14c0-3.314 2.686-6 6-6s6 2.686 6 6"/></svg>Expandus Coaching Team</p>
+          <a href="#" class="ecard__reg link-arrow">Read More</a>
+        </div>
+      </article>
+
+    </div>
+    <div class="events__footer">
+      <a href="#" class="btn btn--cta">View All Events <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- â•â•â•â• SUCCESS STORIES â•â•â•â• -->
+<section class="success sec" id="success">
+  <div class="wrap">
+    <div class="success__hdr">
+      <div class="sec__hd">
+        <span class="eyebrow">Client Stories</span>
+        <h2>Real Businesses. Real Transformation.</h2>
+      </div>
+      <div class="sec__cta">
+        <a href="#" class="btn btn--cta">View All Testimonials <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+
+    <div class="testi3" id="testi3">
+      <div class="testi3__col testi3__col--quote">
+        <div class="testi3__content">
+          <svg class="testi3__quote-icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill="currentColor" d="M9 9v-7h7v7.1c0 4.8-4.5 5.4-4.5 5.4l-0.6-1.4c0 0 2-0.3 2.4-1.9 0.4-1.2-0.4-2.2-0.4-2.2h-3.9z"></path>
+            <path fill="currentColor" d="M0 9v-7h7v7.1c0 4.8-4.5 5.4-4.5 5.4l-0.6-1.4c0 0 2-0.3 2.4-1.9 0.4-1.2-0.4-2.2-0.4-2.2h-3.9z"></path>
+          </svg>
+          <p class="testi3__quote" id="testiQuote1">For fourteen years, I was the business — every decision, every client call, every fire drill ran through me first. Working with Expandus forced me to finally let go of the day-to-day. My leadership team now makes the calls I used to make myself, and more often than not, they make better ones.</p>
+          <div class="testi3__author">
+            <div class="testi3__name" id="testiName1">Dhananjay Sharma</div>
+            <div class="testi3__role" id="testiRole1">Founder, Cleanergy Solutions</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi3__col testi3__col--quote">
+        <div class="testi3__content">
+          <svg class="testi3__quote-icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill="currentColor" d="M9 9v-7h7v7.1c0 4.8-4.5 5.4-4.5 5.4l-0.6-1.4c0 0 2-0.3 2.4-1.9 0.4-1.2-0.4-2.2-0.4-2.2h-3.9z"></path>
+            <path fill="currentColor" d="M0 9v-7h7v7.1c0 4.8-4.5 5.4-4.5 5.4l-0.6-1.4c0 0 2-0.3 2.4-1.9 0.4-1.2-0.4-2.2-0.4-2.2h-3.9z"></path>
+          </svg>
+          <p class="testi3__quote" id="testiQuote2">We were stuck at ₹5 Cr for three years, cycling through the same plateau no matter how hard the team pushed. The Business Maturity Diagnostic showed exactly why — our systems could not scale past a certain point. The coaching gave us the framework to finally break through, and we crossed ₹12 Cr in eighteen months without burning out the team along the way.</p>
+          <div class="testi3__author">
+            <div class="testi3__name" id="testiName2">Rahul Mehta</div>
+            <div class="testi3__role" id="testiRole2">MD, Systango Technologies</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi3__col testi3__col--rating">
+        <a href="#" class="testi3__rating-label">Average Rating</a>
+        <div class="testi3__rating-num">4.9</div>
+        <div class="testi3__stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2z"/></svg>
+        </div>
+        <p class="testi3__rating-count">(150+) Client Reviews</p>
+        <div class="testi3__divider"></div>
+        <div class="testi3__nav">
+          <button class="testi3__arrow" id="testiPrev" aria-label="Previous testimonials">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <button class="testi3__arrow" id="testiNext" aria-label="Next testimonials">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- â•â•â•â• FINAL CTA â•â•â•â• -->
+<section class="fcta">
+  <div class="wrap">
+    <div class="fcta__card">
+      <div class="fcta__left">
+        <span class="eyebrow">Ready To Take The First Step?</span>
+        <h2>Ready to move the Red Dot™?</h2>
+        <p class="sec__desc text-lg">Discover where your business is today, identify what is holding it back, and build a roadmap for scalable growth.</p>
+      </div>
+      <div class="fcta__actions">
+        <a href="#" class="btn btn--coral-cta">Take The Business Maturity Diagnostic™ <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a href="#" class="btn btn--outline-cta">Book A Strategy Session <span class="btn__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- â•â•â•â• FOOTER â•â•â•â• -->
+<footer class="footer">
+  <div class="wrap">
+
+    <!-- Row 1: logo + newsletter -->
+    <div class="footer__top">
+      <img src="img/expandus-logo-footer.svg" alt="Expandus" class="footer__top-logo">
+      <form class="footer__newsletter" onsubmit="return false">
+        <h6 class="footer__newsletter-text">Sign Up for Our Newsletter</h6>
+        <div class="footer__newsletter-field">
+          <input type="email" placeholder="Your Email Address*" aria-label="Your email address" required>
+          <button type="submit" aria-label="Subscribe">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Row 2: brand / quick links / contact -->
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <p class="text-body">Expandus Business Coaching — franchise partner of ActionCOACH India. We help founders build businesses that scale beyond them.</p>
+      </div>
+
+      <div class="footer__col footer__col--links">
+        <h6>Quick Links</h6>
+        <div class="footer__links-cols">
+          <ul class="footer__links text-body">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Team</a></li>
+            <li><a href="#">ActionCOACH Partnership</a></li>
+            <li><a href="#">The Red Dot Theory™</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+          <ul class="footer__links text-body">
+            <li><a href="#">Programs</a></li>
+            <li><a href="#">Workshops</a></li>
+            <li><a href="#">Events &amp; Webinars</a></li>
+            <li><a href="#">Success Stories</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__col footer__col--contact">
+        <ul class="footer__contact">
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@expandus.co.in">hello@expandus.co.in</a></li>
+          <li><span>201, Business Square, Andheri East, Mumbai, MH 400069</span></li>
+        </ul>
+        <div class="footer__social">
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="text-sm">© 2026 Expandus Business Coaching Pvt. Ltd. All rights reserved.</p>
+      <p class="footer__tagline text-sm">Move The Red Dot. Build a Business That Scales.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var testi3 = document.getElementById('testi3');
+  if(!testi3) return;
+
+  var TESTIMONIALS = [
+    { quote:'For fourteen years, I was the business — every decision, every client call, every fire drill ran through me first. Working with Expandus forced me to finally let go of the day-to-day. My leadership team now makes the calls I used to make myself, and more often than not, they make better ones.', name:'Dhananjay Sharma', role:'Founder, Cleanergy Solutions' },
+    { quote:'We were stuck at ₹5 Cr for three years, cycling through the same plateau no matter how hard the team pushed. The Business Maturity Diagnostic showed exactly why — our systems could not scale past a certain point. The coaching gave us the framework to finally break through, and we crossed ₹12 Cr in eighteen months without burning out the team along the way.', name:'Rahul Mehta', role:'MD, Systango Technologies' },
+    { quote:'The Red Dot Theory™ framework is not just theory — it is a practical, actionable map. Before Expandus, I could describe the problem but never quite name it. Now I know exactly where I am in the journey and, more importantly, what to do next. Every session gives me something concrete to act on that same week, not just something to think about.', name:'Priya Nair', role:'CEO, Logiciel Solutions' },
+    { quote:'I finally stopped being the bottleneck in my own business. For years I told myself no one could do things the way I could, so I never delegated properly. Expandus gave me the tools, the systems, and the confidence to build a team that runs without me having to be everywhere at once. I took my first real vacation in six years.', name:'Amit Verma', role:'Director, NexGen IT Solutions' },
+    { quote:'The coaching sessions changed how I think about leadership. I went from managing tasks day to day to actually building systems my team could own. It was uncomfortable at first, handing over decisions I used to make myself, but the results showed within the first quarter — output went up and my inbox finally went quiet.', name:'Sneha Kulkarni', role:'COO, Trigon Manufacturing' },
+    { quote:'What sets Expandus apart is that they understand the real challenges of running a manufacturing business — the shop floor realities, not just the spreadsheets. No generic advice, just precise, relevant coaching built around how our operations actually work. My plant managers now solve problems that used to land straight on my desk.', name:'Rajesh Patel', role:'MD, Patel Precision Works' },
+    { quote:'Our revenue doubled in two years, but more importantly, I now have time for my family again. That balance was something I genuinely thought was impossible as a founder. The Red Dot Theory helped me see that stepping back was not a risk to the business — it was the only way it could actually keep growing.', name:'Kavitha Menon', role:'Founder, BrightSpark Technologies' },
+    { quote:'The Business Maturity Diagnostic was eye-opening. I discovered bottlenecks I did not know existed — in hiring, in cash flow, in how decisions actually got made. We fixed them systematically over six months instead of firefighting one crisis at a time, and the business finally started to feel predictable.', name:'Suresh Iyer', role:'CEO, Iyer Autocomponents' },
+    { quote:'I was sceptical about coaching at first — it felt like one more thing to manage. Three months in, my leadership team had real clarity on our goals, my pipeline grew forty percent, and I was no longer firefighting every single day. Looking back, the scepticism was nearly the most expensive mistake I could have made.', name:'Neha Agarwal', role:'Founder, Agarwal SaaS Labs' },
+    { quote:'Expandus helped us go from reactive to proactive. We built a 12-month growth plan, executed it with real discipline, and hit targets we once thought were aspirational at best. The biggest shift was not the numbers — it was finally having a team that plans ahead instead of just reacting to whatever came up that week.', name:'Vikram Joshi', role:'MD, Joshi Fabricators' }
+  ];
+
+  var quoteCols = testi3.querySelectorAll('.testi3__col--quote');
+  var cols = [
+    {
+      col: quoteCols[0],
+      quote: document.getElementById('testiQuote1'),
+      name: document.getElementById('testiName1'),
+      role: document.getElementById('testiRole1')
+    },
+    {
+      col: quoteCols[1],
+      quote: document.getElementById('testiQuote2'),
+      name: document.getElementById('testiName2'),
+      role: document.getElementById('testiRole2')
+    }
+  ];
+
+  var total = TESTIMONIALS.length;
+  var start = 0;
+
+  function render(){
+    cols.forEach(function(c){ c.col.classList.add('is-fading'); });
+    setTimeout(function(){
+      cols.forEach(function(c, i){
+        var t = TESTIMONIALS[(start + i) % total];
+        c.quote.textContent = t.quote;
+        c.name.textContent  = t.name;
+        c.role.textContent  = t.role;
+        c.col.classList.remove('is-fading');
+      });
+    }, 200);
+  }
+
+  function next(){ start = (start + 2) % total; render(); }
+  function prev(){ start = (start - 2 + total) % total; render(); }
+
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var timer = reducedMotion ? null : setInterval(next, 6000);
+  function restartTimer(){ clearInterval(timer); if(!reducedMotion) timer = setInterval(next, 6000); }
+
+  var prevBtn = document.getElementById('testiPrev');
+  var nextBtn = document.getElementById('testiNext');
+  prevBtn.addEventListener('click', function(){ prev(); restartTimer(); });
+  nextBtn.addEventListener('click', function(){ next(); restartTimer(); });
+
+  testi3.addEventListener('mouseenter', function(){ clearInterval(timer); });
+  testi3.addEventListener('mouseleave', restartTimer);
+})();
+</script>
+
+<script>
+(function(){
+  function initFooterAccordion(){
+    var cols = document.querySelectorAll('.footer__col');
+    if(window.innerWidth <= 640){
+      cols.forEach(function(col){
+        var h6 = col.querySelector('h6');
+        if(!h6) return;
+        if(!h6._accBound){
+          h6._accBound = true;
+          h6.tabIndex = 0;
+          h6.setAttribute('aria-expanded', col.classList.contains('open'));
+          function toggle(){ col.classList.toggle('open'); h6.setAttribute('aria-expanded', col.classList.contains('open')); }
+          h6.addEventListener('click', toggle);
+          h6.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } });
+        }
+      });
+    } else {
+      cols.forEach(function(col){ col.classList.remove('open'); });
+    }
+  }
+  initFooterAccordion();
+  window.addEventListener('resize', initFooterAccordion);
+})();
+</script>
+
+
+<script>
+(function () {
+  'use strict';
+  var nav = document.querySelector('.nav');
+  if (!nav) return;
+
+  var NAV_H    = 72;
+  var lastY    = Math.max(0, window.scrollY);
+  var ticking  = false;
+
+  function isMobileMenuOpen() {
+    var m = document.getElementById('mobileNav');
+    return m && m.classList.contains('open');
+  }
+
+  function update() {
+    var y = Math.max(0, window.scrollY); // guard against iOS rubber-band negative scroll
+
+    if (y <= NAV_H) {
+      // Always visible at the top
+      nav.classList.remove('nav--hidden');
+    } else if (!isMobileMenuOpen()) {
+      // Only change visibility if mobile menu is closed
+      if (y > lastY) {
+        nav.classList.add('nav--hidden');    // scrolling down → hide
+      } else if (y < lastY) {
+        nav.classList.remove('nav--hidden'); // scrolling up → reveal immediately
+      }
+      // y === lastY: no change (tiny or zero movement)
+    }
+
+    lastY   = y;
+    ticking = false;
+  }
+
+  // Throttle to one update per animation frame — no layout thrashing
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      requestAnimationFrame(update);
+      ticking = true;
+    }
+  }, { passive: true });
+
+  // Anchor links: reset baseline after the page jumps so direction detection
+  // starts fresh from the new position instead of treating the jump as a scroll.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    requestAnimationFrame(function () {
+      lastY = Math.max(0, window.scrollY);
+      nav.classList.remove('nav--hidden');
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var items = document.querySelectorAll('.nav__item');
+  items.forEach(function(item){
+    var btn = item.querySelector('.nav__lnk[aria-expanded]');
+    var drop = item.querySelector('.nav__drop');
+    if(!btn || !drop) return;
+
+    function open(){
+      btn.setAttribute('aria-expanded','true');
+      drop.style.pointerEvents = 'auto';
+    }
+    function close(){
+      btn.setAttribute('aria-expanded','false');
+    }
+
+    item.addEventListener('focusin', open);
+    item.addEventListener('focusout', function(e){
+      if(!item.contains(e.relatedTarget)) close();
+    });
+
+    btn.addEventListener('keydown', function(e){
+      if(e.key==='Escape'){ close(); btn.blur(); }
+    });
+    drop.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('keydown', function(e){
+        if(e.key==='Escape'){ close(); btn.focus(); }
+      });
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var hero = document.querySelector('.hero');
+  var img  = document.querySelector('.hero__img');
+  if(!hero || !img) return;
+  var enabled = false;
+  var rafId   = null;
+  setTimeout(function(){ enabled = true; }, 700);
+  hero.addEventListener('mousemove', function(e){
+    if(!enabled || rafId) return;
+    var ex = e.clientX, ey = e.clientY;
+    rafId = requestAnimationFrame(function(){
+      rafId = null;
+      var r  = hero.getBoundingClientRect();
+      var nx = (ex - (r.left + r.width  / 2)) / (r.width  / 2);
+      var ny = (ey - (r.top  + r.height / 2)) / (r.height / 2);
+      img.style.transform =
+        'rotateY(' + (nx *  4.5).toFixed(2) + 'deg)' +
+        ' rotateX(' + (-ny * 3).toFixed(2) + 'deg)' +
+        ' translate3d(' + (nx * 10).toFixed(1) + 'px,' + (ny * 7).toFixed(1) + 'px, 0)';
+    });
+  });
+  hero.addEventListener('mouseleave', function(){
+    if(rafId){ cancelAnimationFrame(rafId); rafId = null; }
+    img.style.transform = '';
+  });
+})();
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  function initRdtStory(){
+    var section = document.querySelector('[data-rdt-story]');
+    if(!section) return;
+
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduced || typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined'){
+      document.getElementById('rdt').classList.add('rdt--static');
+      return;
+    }
+    gsap.registerPlugin(ScrollTrigger);
+
+    var pin      = section.querySelector('.rdt-story__pin');
+    var images   = section.querySelectorAll('[data-stage-img]');
+    var navItems = section.querySelectorAll('[data-stage-nav]');
+    var contentEl = section.querySelector('.rdt-story__content');
+    var scrollEl  = section.querySelector('[data-rdt-scroll]');
+    var stagePanels = scrollEl ? scrollEl.querySelectorAll('[data-stage-panel]') : [];
+    var total    = images.length;
+    if(!pin || !total || !contentEl || !scrollEl) return;
+
+    var mm = gsap.matchMedia();
+
+    mm.add('(min-width: 1025px)', function(){
+      var current = -1;
+      var offsets = [];
+      var maxTranslate = 0;
+      var readingOffset = 32; // how far below the column's top edge a stage counts as "reached"
+
+      function measure(){
+        offsets = [].map.call(stagePanels, function(p){ return p.offsetTop; });
+        maxTranslate = Math.max(0, scrollEl.scrollHeight - contentEl.clientHeight);
+      }
+      measure();
+
+      function setActive(idx){
+        if(idx === current) return;
+        current = idx;
+        images.forEach(function(img){ img.classList.toggle('is-active', +img.dataset.stageImg === idx); });
+        navItems.forEach(function(n){ n.classList.toggle('is-active', +n.dataset.stageNav === idx); });
+      }
+
+      setActive(0);
+
+      function syncToProgress(progress){
+        var y = progress * maxTranslate;
+        gsap.set(scrollEl, { y: -y });
+
+        var idx = 0;
+        for (var i = 0; i < offsets.length; i++){
+          if (offsets[i] <= y + readingOffset) idx = i;
+        }
+        // A short last panel can sit beyond what the container can ever scroll to
+        // (its offset > maxTranslate), so the loop above can never select it — treat
+        // reaching the scroll ceiling as having reached the final stage. Compare against
+        // maxTranslate (not progress) since ScrollTrigger's float end value means
+        // progress can land at 0.9999 rather than a clean 1 right at the pin's end.
+        if (offsets.length && y >= maxTranslate - 1) idx = offsets.length - 1;
+        setActive(idx);
+      }
+
+      // Pin the section for one viewport per stage; scroll progress drives the internal
+      // content scroll, and the stage whose block has crossed the reading line becomes active.
+      var st = ScrollTrigger.create({
+        trigger: pin,
+        start: 'top top',
+        end: function(){ return '+=' + (window.innerHeight * total); },
+        pin: true,
+        pinSpacing: true,
+        anticipatePin: 1,
+        // Instant 1:1 tracking, not smoothed — syncToProgress already does a direct
+        // gsap.set (no tween), so a scrub lag here only desyncs the pin (which unpins
+        // on raw scroll position, instantly) from the content translate (which would
+        // otherwise keep "catching up" for the lag duration), causing a visible
+        // overlap with the next section on fast reverse scroll.
+        // NOTE: fastScrollEnd is intentionally omitted — it exists to stop a laggy
+        // (numeric) scrub from feeling like it's endlessly catching up on a fast
+        // flick, but with scrub:true there's no lag to correct. Left enabled, it can
+        // still force progress to snap to 0/1 on a fast reverse flick before the pin
+        // has actually unpinned, rendering the wrong (blank) state for a frame.
+        scrub: true,
+        invalidateOnRefresh: true,
+        onRefresh: measure,
+        onUpdate: function(self){ syncToProgress(self.progress); },
+        // Reverse-scrolling fast enough can leave the pin (and the internal content
+        // translate) out of sync with the true scroll position — force a hard resync
+        // the moment the section is left in either direction.
+        onLeaveBack: function(){ syncToProgress(0); },
+        onLeave: function(){ syncToProgress(1); },
+        onEnterBack: function(self){ syncToProgress(self.progress); }
+      });
+
+      var resizeTimer;
+      function onResize(){
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function(){
+          // Verified via direct testing: the FIRST ScrollTrigger.refresh() on this trigger
+          // can leave it unpinned (position:static, parked off-screen) even while the
+          // scroll position is still deep inside its pin range — because the resize also
+          // fires mid-scroll (e.g. mobile address-bar show/hide), that shows as a blank
+          // white gap where the pinned content should be. A second, immediate refresh()
+          // reliably re-settles the pin state; every refresh after the first is unaffected.
+          ScrollTrigger.refresh();
+          ScrollTrigger.refresh();
+        }, 200);
+      }
+      window.addEventListener('resize', onResize);
+
+      return function(){
+        window.removeEventListener('resize', onResize);
+        gsap.set(scrollEl, { y: 0 });
+        st.kill();
+      };
+    });
+  }
+
+  // Defer until every resource (fonts, images) and the viewport are fully settled —
+  // gsap.matchMedia evaluates window.innerWidth synchronously on .add(), and running
+  // that check before layout is final can miss the desktop breakpoint.
+  if(document.readyState === 'complete') initRdtStory();
+  else window.addEventListener('load', initRdtStory);
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
