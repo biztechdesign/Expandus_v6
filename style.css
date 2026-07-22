@@ -1425,16 +1425,17 @@ body { padding-top: 72px }
 .footer__top-logo { height:45px; flex-shrink:0 }
 .footer__newsletter        { display:flex; align-items:center; gap:var(--space-xl); flex-wrap:wrap }
 .footer__newsletter-text   { font-family:var(--font-body); font-weight:600; font-size:var(--text-h6); color:#fff; line-height:1.4; margin:0; max-width:320px }
-.footer__newsletter-field  { display:flex; align-items:center; background:var(--plum-soft); border-radius:0; overflow:hidden; width:320px; max-width:100% }
+.footer__newsletter-field  { display:flex; align-items:center; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.18); border-radius:0; overflow:hidden; width:320px; max-width:100% }
+.footer__newsletter-field:focus-within { border-color:rgba(255,255,255,.4) }
 .footer__newsletter-field input { flex:1; min-width:0; border:none; background:transparent; padding:14px 16px; font-family:var(--font-body); font-size:var(--text-body); color:#fff }
 .footer__newsletter-field input:focus { outline:none }
-.footer__newsletter-field input::placeholder { color:rgba(255,255,255,.6) }
+.footer__newsletter-field input::placeholder { color:rgba(255,255,255,.5) }
 .footer__newsletter-field button {
   flex-shrink:0; width:44px; height:44px; margin:4px; border:none; border-radius:0;
-  background:var(--plum); color:#fff; display:flex; align-items:center; justify-content:center;
-  cursor:pointer; transition:background var(--t);
+  background:transparent; color:#fff; display:flex; align-items:center; justify-content:center;
+  cursor:pointer; transition:color var(--t);
 }
-.footer__newsletter-field button:hover { background:var(--icon-color) }
+.footer__newsletter-field button:hover { color:var(--icon-color) }
 
 /* Row 2 — brand / quick links / contact */
 .footer__grid      { display:grid; grid-template-columns:1.1fr 1.3fr 1fr; gap:var(--space-2xl) }
