@@ -709,7 +709,7 @@ body { padding-top: 72px }
   padding:6px 16px;
   border:1.5px solid var(--coral);
   border-radius:var(--radius-pill);
-  background:var(--coral-tint);
+  background:var(--surface-section);
 }
 .hero__h1 { margin-bottom:var(--space-md); color:var(--hero-text-primary) }
 .hero__h1 span { color:var(--icon-color) }
@@ -1419,7 +1419,7 @@ body { padding-top: 72px }
 /* Row 1 — logo + newsletter */
 .footer__top {
   display:flex; align-items:center; justify-content:space-between; gap:var(--space-xl);
-  padding-bottom:var(--space-2xl);
+  padding-bottom:40px;
   border-bottom:1px solid rgba(255,255,255,.12);
 }
 .footer__top-logo { height:45px; flex-shrink:0 }
